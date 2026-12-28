@@ -24,6 +24,7 @@ export default function Home() {
       <Suspense>
         <Today />
       </Suspense>
+      <p>Built during the Building with AI agents course.</p>
     </main>
   );
 }
